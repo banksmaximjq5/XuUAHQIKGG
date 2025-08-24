@@ -1,0 +1,38 @@
+```python
+import random
+
+options = ['Yes', 'No', 'Maybe']
+
+answer = random.choice(options)
+print(answer)
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+random.shuffle(numbers)
+print(numbers)
+
+dice_roll = random.randint(1, 6)
+print(f"The dice rolled: {dice_roll}")
+
+password = ''.join(random.choices('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890', k=8))
+print(f"Generated password: {password}")
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+
+random_color = random.choice(colors)
+print(f"Random color chosen: {random_color}")
+
+for i in range(10):
+    print(random.randint(1, 100), end=' ')
+
+random_number = random.uniform(1, 10)
+print(f"\nRandom number between 1 and 10: {random_number}")
+
+choices = random.sample(range(1, 20), 5)
+print(f"Random sample of 5 numbers: {choices}")
+
+if random.random() < 0.5:
+    print("Heads")
+else:
+    print("Tails")
+```
